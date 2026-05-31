@@ -1,0 +1,2004 @@
+<!DOCTYPE html>
+<html lang="id"><head><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjBmNWQ0MDUwMTk3Y2VjYTZlNzQ4NWJlZmE4OTk2ZGQ3OTJlYTVkMDkiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxNjk2NjA0NTAyMTU3OTU5Njg1NiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjX2Y4ZWNkNzY0ZTQ0ZTFiNDVfbWVuc2l2ZV93ZWJzaXRlLmh0bWwtNzg5In0sImV4cCI6MTc4MDE5NDE2NSwiaWF0IjoxNzgwMTkwNTY1LCJhbGciOiJSUzI1NiJ9.Z_0xdD8I20-SDBh5pujFnWYV4bgHxzV-psUMizp-XS2RrvqV5GlETG66fAvg8KgRKRy1G6yiszhvXD4WVLRLDFqKTto8FLFxQSdpm-SQdvcHanNgQusb0CCN8zOLGvX2sRVRC7Kscy8jzqEX6UgA1B2q0tv2SFj3LOInc24wWiDCbtH7-SFFeYQAzKUOsCYluqMGYvrrn2DJ5pmZXeJ__RZ_r5CxEanCv70J53tV6usodMIIUFOTyWB5rMtMIP2j_shA8KKNP2MBDB7ImSG9v2Yq6Hvvr55ZvAZLTC8I6vu-w1uAGtzw4DDzDznAFiWcKJJg209pmcWvCeubHZD0Kw","c_f8ecd764e44e1b45_mensive_website.html-789")</script><script>(function(){'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){var c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){var b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){let [c,,e]=ia.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;var c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){var d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){var d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function ua(a,b){return t(function*(){var d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){var d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){var {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){var {width:d,height:c}=A(a,b),e=yield wa(a,b);e=yield B(e);var f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;let c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){var b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+})();</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.g=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.h="";var l=0,t=null,r=null,q=[],F=new TextEncoder,G=new TextDecoder;
+c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*16|0;return(f===
+"x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;(g=t)==null||g.postMessage(a)}};
+Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image"]})</script><script>(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Special Mensiversary - Sweetest Moments</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Quicksand -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Quicksand:wght@300..700&amp;display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brown: {
+                            50: '#FDFBF7',
+                            100: '#FAF6F0',
+                            200: '#EADBC8',
+                            300: '#DAC0A3',
+                            400: '#C0A080',
+                            500: '#A08060',
+                            600: '#8B5E3C',
+                            700: '#704F38',
+                            800: '#5C3D2E',
+                            900: '#3D251E',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Quicksand"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #FAF6F0;
+            color: #5C3D2E;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+        .serif-font {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Vinyl rotation animation */
+        @keyframes rotate-vinyl {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .animate-spin-slow {
+            animation: rotate-vinyl 10s linear infinite;
+        }
+        .animate-spin-paused {
+            animation-play-state: paused;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF6F0;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #DAC0A3;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #8B5E3C;
+        }
+        /* Sparkle/floating hearts animation */
+        @keyframes float-heart {
+            0% { transform: translateY(0) scale(1) rotate(0deg); opacity: 0.9; }
+            100% { transform: translateY(-120px) scale(1.4) rotate(20deg); opacity: 0; }
+        }
+        .floating-heart {
+            position: absolute;
+            animation: float-heart 2.5s ease-out forwards;
+            pointer-events: none;
+        }
+        /* Card flipping mechanics */
+        .card-flip {
+            perspective: 1000px;
+        }
+        .card-inner {
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+        .card-flip:click .card-inner, .card-flipped {
+            transform: rotateY(180deg);
+        }
+        .card-front, .card-back {
+            backface-visibility: hidden;
+        }
+        .card-back {
+            transform: rotateY(180deg);
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:"Quicksand", sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.inset-10{inset:2.5rem}.inset-2{inset:0.5rem}.inset-6{inset:1.5rem}.-right-6{right:-1.5rem}.-top-6{top:-1.5rem}.bottom-6{bottom:1.5rem}.bottom-8{bottom:2rem}.left-1\/2{left:50%}.right-4{right:1rem}.right-6{right:1.5rem}.top-0{top:0px}.top-4{top:1rem}.-top-2{top:-0.5rem}.left-\[-110px\]{left:-110px}.left-\[-9px\]{left:-9px}.right-3{right:0.75rem}.top-3{top:0.75rem}.top-6{top:1.5rem}.z-10{z-index:10}.z-50{z-index:50}.m-8{margin:2rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-1{margin-left:0.25rem}.ml-4{margin-left:1rem}.ml-8{margin-left:2rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-8{margin-top:2rem}.mr-4{margin-right:1rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-square{aspect-ratio:1 / 1}.aspect-video{aspect-ratio:16 / 9}.h-10{height:2.5rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-24{height:6rem}.h-3{height:0.75rem}.h-44{height:11rem}.h-48{height:12rem}.h-80{height:20rem}.h-full{height:100%}.h-5{height:1.25rem}.max-h-\[85vh\]{max-height:85vh}.min-h-\[300px\]{min-height:300px}.min-h-screen{min-height:100vh}.w-0{width:0px}.w-10{width:2.5rem}.w-12{width:3rem}.w-14{width:3.5rem}.w-16{width:4rem}.w-2{width:0.5rem}.w-24{width:6rem}.w-3{width:0.75rem}.w-44{width:11rem}.w-48{width:12rem}.w-full{width:100%}.w-28{width:7rem}.w-5{width:1.25rem}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-5xl{max-width:64rem}.max-w-6xl{max-width:72rem}.max-w-\[95vw\]{max-width:95vw}.max-w-md{max-width:28rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.origin-top-right{transform-origin:top right}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-20{--tw-translate-y:5rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-\[25deg\]{--tw-rotate:25deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scale-95{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes bounce{0%, 100%{transform:translateY(-25%);animation-timing-function:cubic-bezier(0.8,0,1,1)}50%{transform:none;animation-timing-function:cubic-bezier(0,0,0.2,1)}}.animate-bounce{animation:bounce 1s infinite}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.justify-around{justify-content:space-around}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-12 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.whitespace-pre-wrap{white-space:pre-wrap}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded{border-radius:0.25rem}.border{border-width:1px}.border-4{border-width:4px}.border-y{border-top-width:1px;border-bottom-width:1px}.border-b{border-bottom-width:1px}.border-l-2{border-left-width:2px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-brown-100{--tw-border-opacity:1;border-color:rgb(250 246 240 / var(--tw-border-opacity, 1))}.border-brown-200{--tw-border-opacity:1;border-color:rgb(234 219 200 / var(--tw-border-opacity, 1))}.border-brown-300{--tw-border-opacity:1;border-color:rgb(218 192 163 / var(--tw-border-opacity, 1))}.border-brown-300\/20{border-color:rgb(218 192 163 / 0.2)}.border-brown-300\/30{border-color:rgb(218 192 163 / 0.3)}.border-brown-300\/40{border-color:rgb(218 192 163 / 0.4)}.border-brown-300\/50{border-color:rgb(218 192 163 / 0.5)}.border-brown-400{--tw-border-opacity:1;border-color:rgb(192 160 128 / var(--tw-border-opacity, 1))}.border-brown-600{--tw-border-opacity:1;border-color:rgb(139 94 60 / var(--tw-border-opacity, 1))}.border-brown-600\/50{border-color:rgb(139 94 60 / 0.5)}.border-brown-700{--tw-border-opacity:1;border-color:rgb(112 79 56 / var(--tw-border-opacity, 1))}.border-brown-800{--tw-border-opacity:1;border-color:rgb(92 61 46 / var(--tw-border-opacity, 1))}.border-neutral-700\/50{border-color:rgb(64 64 64 / 0.5)}.border-neutral-800{--tw-border-opacity:1;border-color:rgb(38 38 38 / var(--tw-border-opacity, 1))}.border-neutral-900{--tw-border-opacity:1;border-color:rgb(23 23 23 / var(--tw-border-opacity, 1))}.bg-\[\#FCF8F2\]{--tw-bg-opacity:1;background-color:rgb(252 248 242 / var(--tw-bg-opacity, 1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-brown-100{--tw-bg-opacity:1;background-color:rgb(250 246 240 / var(--tw-bg-opacity, 1))}.bg-brown-100\/50{background-color:rgb(250 246 240 / 0.5)}.bg-brown-200{--tw-bg-opacity:1;background-color:rgb(234 219 200 / var(--tw-bg-opacity, 1))}.bg-brown-200\/30{background-color:rgb(234 219 200 / 0.3)}.bg-brown-200\/50{background-color:rgb(234 219 200 / 0.5)}.bg-brown-300{--tw-bg-opacity:1;background-color:rgb(218 192 163 / var(--tw-bg-opacity, 1))}.bg-brown-300\/40{background-color:rgb(218 192 163 / 0.4)}.bg-brown-300\/70{background-color:rgb(218 192 163 / 0.7)}.bg-brown-50{--tw-bg-opacity:1;background-color:rgb(253 251 247 / var(--tw-bg-opacity, 1))}.bg-brown-500{--tw-bg-opacity:1;background-color:rgb(160 128 96 / var(--tw-bg-opacity, 1))}.bg-brown-600{--tw-bg-opacity:1;background-color:rgb(139 94 60 / var(--tw-bg-opacity, 1))}.bg-brown-700{--tw-bg-opacity:1;background-color:rgb(112 79 56 / var(--tw-bg-opacity, 1))}.bg-brown-700\/60{background-color:rgb(112 79 56 / 0.6)}.bg-brown-800{--tw-bg-opacity:1;background-color:rgb(92 61 46 / var(--tw-bg-opacity, 1))}.bg-brown-900{--tw-bg-opacity:1;background-color:rgb(61 37 30 / var(--tw-bg-opacity, 1))}.bg-brown-900\/95{background-color:rgb(61 37 30 / 0.95)}.bg-green-500{--tw-bg-opacity:1;background-color:rgb(34 197 94 / var(--tw-bg-opacity, 1))}.bg-neutral-900{--tw-bg-opacity:1;background-color:rgb(23 23 23 / var(--tw-bg-opacity, 1))}.bg-neutral-950\/80{background-color:rgb(10 10 10 / 0.8)}.bg-transparent{background-color:transparent}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/70{background-color:rgb(255 255 255 / 0.7)}.bg-white\/85{background-color:rgb(255 255 255 / 0.85)}.bg-yellow-600\/80{background-color:rgb(202 138 4 / 0.8)}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-100\/80{background-color:rgb(254 243 199 / 0.8)}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-black\/50{background-color:rgb(0 0 0 / 0.5)}.bg-brown-900\/60{background-color:rgb(61 37 30 / 0.6)}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-\[radial-gradient\(\#e5e7eb_1px\2c transparent_1px\)\]{background-image:radial-gradient(#e5e7eb 1px,transparent 1px)}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.from-brown-100{--tw-gradient-from:#FAF6F0 var(--tw-gradient-from-position);--tw-gradient-to:rgb(250 246 240 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-brown-100{--tw-gradient-to:rgb(250 246 240 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #FAF6F0 var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-brown-200{--tw-gradient-to:#EADBC8 var(--tw-gradient-to-position)}.bg-cover{background-size:cover}.bg-center{background-position:center}.object-cover{object-fit:cover}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.p-1{padding:0.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-24{padding-top:6rem;padding-bottom:6rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-3{padding-bottom:0.75rem}.pr-3{padding-right:0.75rem}.pt-6{padding-top:1.5rem}.pl-8{padding-left:2rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-sans{font-family:"Quicksand", sans-serif}.font-serif{font-family:"Playfair Display", serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-9xl{font-size:8rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.font-medium{font-weight:500}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-brown-100{--tw-text-opacity:1;color:rgb(250 246 240 / var(--tw-text-opacity, 1))}.text-brown-300{--tw-text-opacity:1;color:rgb(218 192 163 / var(--tw-text-opacity, 1))}.text-brown-400{--tw-text-opacity:1;color:rgb(192 160 128 / var(--tw-text-opacity, 1))}.text-brown-50{--tw-text-opacity:1;color:rgb(253 251 247 / var(--tw-text-opacity, 1))}.text-brown-500{--tw-text-opacity:1;color:rgb(160 128 96 / var(--tw-text-opacity, 1))}.text-brown-600{--tw-text-opacity:1;color:rgb(139 94 60 / var(--tw-text-opacity, 1))}.text-brown-700{--tw-text-opacity:1;color:rgb(112 79 56 / var(--tw-text-opacity, 1))}.text-brown-800{--tw-text-opacity:1;color:rgb(92 61 46 / var(--tw-text-opacity, 1))}.text-brown-900{--tw-text-opacity:1;color:rgb(61 37 30 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.line-through{-webkit-text-decoration-line:line-through;text-decoration-line:line-through}.accent-brown-600{accent-color:#8B5E3C}.opacity-0{opacity:0}.opacity-10{opacity:0.1}.opacity-85{opacity:0.85}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.blur-xl{--tw-blur:blur(24px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-100{transition-duration:100ms}.duration-300{transition-duration:300ms}.duration-500{transition-duration:500ms}.duration-700{transition-duration:700ms}.duration-200{transition-duration:200ms}.ease-in-out{transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1)}.\[background-size\:16px_16px\]{background-size:16px 16px}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:scale-\[1\.01\]:hover{--tw-scale-x:1.01;--tw-scale-y:1.01;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:scale-\[1\.02\]:hover{--tw-scale-x:1.02;--tw-scale-y:1.02;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:scale-\[1\.03\]:hover{--tw-scale-x:1.03;--tw-scale-y:1.03;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-brown-400:hover{--tw-border-opacity:1;border-color:rgb(192 160 128 / var(--tw-border-opacity, 1))}.hover\:bg-amber-500:hover{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.hover\:bg-brown-200:hover{--tw-bg-opacity:1;background-color:rgb(234 219 200 / var(--tw-bg-opacity, 1))}.hover\:bg-brown-600:hover{--tw-bg-opacity:1;background-color:rgb(139 94 60 / var(--tw-bg-opacity, 1))}.hover\:bg-brown-700:hover{--tw-bg-opacity:1;background-color:rgb(112 79 56 / var(--tw-bg-opacity, 1))}.hover\:bg-brown-800:hover{--tw-bg-opacity:1;background-color:rgb(92 61 46 / var(--tw-bg-opacity, 1))}.hover\:bg-red-500:hover{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-red-500:hover{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.hover\:text-red-700:hover{--tw-text-opacity:1;color:rgb(185 28 28 / var(--tw-text-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:outline-dashed:focus{outline-style:dashed}.focus\:outline-2:focus{outline-width:2px}.focus\:outline-1:focus{outline-width:1px}.focus\:outline-brown-400:focus{outline-color:#C0A080}.focus\:outline-brown-300:focus{outline-color:#DAC0A3}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-brown-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(160 128 96 / var(--tw-ring-opacity, 1))}.group:hover .group-hover\:text-brown-300{--tw-text-opacity:1;color:rgb(218 192 163 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:hidden{display:none}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}@media (min-width: 768px){.md\:left-\[21px\]{left:21px}.md\:ml-32{margin-left:8rem}.md\:block{display:block}.md\:inline{display:inline}.md\:hidden{display:none}.md\:aspect-square{aspect-ratio:1 / 1}.md\:w-1\/3{width:33.333333%}.md\:max-w-xl{max-width:36rem}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:gap-6{gap:1.5rem}.md\:p-10{padding:2.5rem}.md\:p-12{padding:3rem}.md\:pl-24{padding-left:6rem}.md\:text-4xl{font-size:2.25rem;line-height:2.5rem}.md\:text-7xl{font-size:4.5rem;line-height:1}.md\:text-xl{font-size:1.25rem;line-height:1.75rem}.md\:text-xs{font-size:0.75rem;line-height:1rem}}@media (min-width: 1024px){.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style></head>
+<body class="relative">
+
+    <!-- TOP FLOATING CONTROL BAR (Hanya terlihat saat mengedit. Dihapus saat didownload) -->
+    
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-screen flex flex-col items-center justify-center text-center p-6 bg-gradient-to-b from-brown-100 via-brown-100 to-brown-200">
+        <!-- Soft decorative backgrounds -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none flex justify-around items-center flex-wrap overflow-hidden">
+            <i class="fa-solid fa-heart text-9xl text-brown-400 m-8"></i>
+            <i class="fa-solid fa-star text-9xl text-brown-400 m-8"></i>
+            <i class="fa-solid fa-heart text-9xl text-brown-400 m-8"></i>
+        </div>
+
+        <div class="z-10 max-w-3xl">
+            <span class="text-brown-700 uppercase tracking-widest text-xs font-bold bg-brown-300/40 px-4 py-2 rounded-full inline-block mb-6 shadow-sm border border-brown-300/30">
+                ✨ Happy Mensiversary ✨
+            </span>
+            
+            <!-- Editable Hero Title -->
+            <h1 id="heroTitle" class="serif-font text-5xl md:text-7xl font-bold text-brown-800 mb-6 leading-tight px-2" onblur="updateData('heroTitle', this.innerHTML)">Happy 3rd Month, My Favorite Human!</h1>
+            
+            <!-- Editable Hero Subtitle -->
+            <p id="heroSubtitle" class="text-lg md:text-xl text-brown-700 max-w-2xl mx-auto mb-10 italic px-2" onblur="updateData('heroSubtitle', this.innerHTML)">"Hari ini, esok, dan selamanya. Terima kasih sudah menjadi bagian terindah dari duniaku yang biasa-biasa saja."</p>
+
+            <!-- Editable Anniversary Date Picker -->
+            
+
+            <!-- Beautiful Live Counter Grid -->
+            <div class="grid grid-cols-4 gap-3 md:gap-6 max-w-xl mx-auto">
+                <div class="bg-brown-800 text-brown-100 p-4 rounded-2xl shadow-xl transform hover:-translate-y-1 transition duration-300">
+                    <span id="countDays" class="block text-3xl md:text-4xl font-extrabold serif-font">106</span>
+                    <span class="text-xxs md:text-xs uppercase tracking-wider opacity-85">Hari</span>
+                </div>
+                <div class="bg-brown-700 text-brown-100 p-4 rounded-2xl shadow-xl transform hover:-translate-y-1 transition duration-300">
+                    <span id="countHours" class="block text-3xl md:text-4xl font-extrabold serif-font">01</span>
+                    <span class="text-xxs md:text-xs uppercase tracking-wider opacity-85">Jam</span>
+                </div>
+                <div class="bg-brown-600 text-brown-100 p-4 rounded-2xl shadow-xl transform hover:-translate-y-1 transition duration-300">
+                    <span id="countMinutes" class="block text-3xl md:text-4xl font-extrabold serif-font">22</span>
+                    <span class="text-xxs md:text-xs uppercase tracking-wider opacity-85">Menit</span>
+                </div>
+                <div class="bg-brown-500 text-brown-100 p-4 rounded-2xl shadow-xl transform hover:-translate-y-1 transition duration-300">
+                    <span id="countSeconds" class="block text-3xl md:text-4xl font-extrabold serif-font">52</span>
+                    <span class="text-xxs md:text-xs uppercase tracking-wider opacity-85">Detik</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce cursor-pointer" onclick="scrollToSection('musicSection')">
+            <i class="fa-solid fa-chevron-down text-brown-600 text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- MUSIC PLAYER SECTION -->
+    <section id="musicSection" class="py-20 px-6 bg-brown-200/50 border-y border-brown-300/30 flex flex-col items-center relative overflow-hidden">
+        <div class="max-w-xl w-full bg-white/85 backdrop-blur-md p-8 rounded-3xl shadow-xl border border-brown-300/40 relative z-10 flex flex-col items-center">
+            <h3 class="serif-font text-2xl font-bold text-brown-800 mb-2">Our Love Soundtrack</h3>
+            <p class="text-xs text-brown-500 mb-6 text-center">Klik piringan hitam atau tombol putar untuk mendengarkan lagu cinta kita</p>
+
+            <!-- Vinyl and Tone Arm Animation Group -->
+            <div class="relative w-48 h-48 mb-8 flex justify-center items-center">
+                <!-- Outer Vinyl -->
+                <div id="vinylDisk" onclick="togglePlayMusic()" class="w-44 h-44 rounded-full bg-neutral-900 border-4 border-neutral-800 shadow-2xl flex items-center justify-center cursor-pointer animate-spin-slow animate-spin-paused transition-transform duration-500 hover:scale-105">
+                    <div class="absolute inset-2 rounded-full border border-neutral-700/50"></div>
+                    <div class="absolute inset-6 rounded-full border border-neutral-700/50"></div>
+                    <div class="absolute inset-10 rounded-full border border-neutral-700/50"></div>
+                    <!-- Center label -->
+                    <div class="w-16 h-16 rounded-full bg-brown-300 flex items-center justify-center border-4 border-brown-100 relative">
+                        <div id="vinylCenterCover" class="w-full h-full rounded-full bg-cover bg-center" style="background-image: url('data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\' fill=\'%238B5E3C\'><circle cx=\'50\' cy=\'50\' r=\'40\'/></svg>');"></div>
+                        <div class="absolute w-3 h-3 bg-white rounded-full border border-neutral-900"></div>
+                    </div>
+                </div>
+                <!-- Tone Arm -->
+                <div id="toneArm" class="absolute top-0 right-4 w-12 h-24 origin-top-right transition-transform duration-700 ease-in-out transform rotate-[25deg] pointer-events-none">
+                    <svg viewBox="0 0 100 200" class="w-full h-full">
+                        <circle cx="80" cy="20" r="15" fill="#a3a3a3"></circle>
+                        <circle cx="80" cy="20" r="6" fill="#525252"></circle>
+                        <path d="M 80 20 L 40 120 L 40 160" fill="none" stroke="#d4d4d4" stroke-width="6" stroke-linecap="round"></path>
+                        <rect x="30" y="155" width="20" height="30" rx="3" fill="#404040"></rect>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Song Metadata & Player Controls -->
+            <div class="text-center w-full">
+                <h4 id="songTitle" class="font-bold text-lg text-brown-800 focus:outline-none" onblur="updateData('songTitle', this.innerText)">Perfect - Ed Sheeran</h4>
+                <p class="text-xs text-brown-600 mt-1 mb-4 italic">Lagu yang selalu mengingatkan aku tentang dirimu</p>
+
+                <!-- Audio Element (Internal/Upload) -->
+                <audio id="mainAudio" loop="" class="hidden" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+
+                <!-- Progress Bar -->
+                <div class="w-full bg-brown-200 h-2 rounded-full overflow-hidden mb-6 cursor-pointer" onclick="seekAudio(event)">
+                    <div id="audioProgressBar" class="bg-brown-600 h-full w-0 transition-all duration-100"></div>
+                </div>
+
+                <!-- Custom Controls Layout -->
+                <div class="flex justify-center items-center gap-6">
+                    <button onclick="changeVolume(-0.1)" class="w-10 h-10 rounded-full bg-brown-100 hover:bg-brown-200 text-brown-700 flex items-center justify-center transition">
+                        <i class="fa-solid fa-volume-low"></i>
+                    </button>
+                    <button id="playBtn" onclick="togglePlayMusic()" class="w-14 h-14 rounded-full bg-brown-600 hover:bg-brown-700 text-brown-100 flex items-center justify-center text-xl transition shadow-lg hover:scale-105">
+                        <i id="playIcon" class="fa-solid fa-play"></i>
+                    </button>
+                    <button onclick="changeVolume(0.1)" class="w-10 h-10 rounded-full bg-brown-100 hover:bg-brown-200 text-brown-700 flex items-center justify-center transition">
+                        <i class="fa-solid fa-volume-high"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REASONS WHY I LOVE YOU SECTION (Flipping Cards) -->
+    <section class="py-24 px-6 bg-brown-50">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="serif-font text-4xl font-bold text-brown-800 mb-3">3 Reasons Why I Love You</h2>
+                <p class="text-brown-600 italic">Klik setiap kartu untuk menemukan alasan manis di baliknya.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Reason Card 1 -->
+                <div class="card-flip h-80 cursor-pointer" onclick="flipCard(this)">
+                    <div class="card-inner relative w-full h-full text-center duration-500">
+                        <!-- Front -->
+                        <div class="card-front absolute w-full h-full bg-brown-200 rounded-3xl p-6 flex flex-col justify-center items-center shadow-lg border border-brown-300">
+                            <span class="text-4xl mb-4">✨</span>
+                            <h3 id="reason1Title" class="serif-font font-bold text-xl text-brown-900 focus:outline-none" onblur="updateData('reason1Title', this.innerText)" onclick="event.stopPropagation()">Caramu Tersenyum</h3>
+                            <p class="text-xs text-brown-600 mt-2">Ketuk untuk membalikkan kartu</p>
+                        </div>
+                        <!-- Back -->
+                        <div class="card-back absolute w-full h-full bg-brown-800 text-brown-100 rounded-3xl p-6 flex flex-col justify-center items-center shadow-lg transform rotate-Y-180">
+                            <p id="reason1Text" class="text-sm leading-relaxed focus:outline-none" onblur="updateData('reason1Text', this.innerText)" onclick="event.stopPropagation()">"Senyumanmu adalah hal pertama yang mencerahkan hariku yang paling mendung sekalipun. Di dalam senyumanmu, aku menemukan rumah tempat jiwaku ingin menetap selamanya."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reason Card 2 -->
+                <div class="card-flip h-80 cursor-pointer" onclick="flipCard(this)">
+                    <div class="card-inner relative w-full h-full text-center duration-500">
+                        <!-- Front -->
+                        <div class="card-front absolute w-full h-full bg-brown-300/70 rounded-3xl p-6 flex flex-col justify-center items-center shadow-lg border border-brown-300">
+                            <span class="text-4xl mb-4">🤗</span>
+                            <h3 id="reason2Title" class="serif-font font-bold text-xl text-brown-900 focus:outline-none" onblur="updateData('reason2Title', this.innerText)" onclick="event.stopPropagation()">Kesabarannya Hatimu</h3>
+                            <p class="text-xs text-brown-600 mt-2">Ketuk untuk membalikkan kartu</p>
+                        </div>
+                        <!-- Back -->
+                        <div class="card-back absolute w-full h-full bg-brown-700 text-brown-100 rounded-3xl p-6 flex flex-col justify-center items-center shadow-lg transform rotate-Y-180">
+                            <p id="reason2Text" class="text-sm leading-relaxed focus:outline-none" onblur="updateData('reason2Text', this.innerText)" onclick="event.stopPropagation()">"Caramu memahamiku di saat aku sulit dipahami adalah hadiah terindah yang pernah kuterima. Terima kasih sudah selalu sabar dan membimbing hatiku dengan kelembutanmu."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reason Card 3 -->
+                <div class="card-flip h-80 cursor-pointer" onclick="flipCard(this)">
+                    <div class="card-inner relative w-full h-full text-center duration-500">
+                        <!-- Front -->
+                        <div class="card-front absolute w-full h-full bg-brown-200 rounded-3xl p-6 flex flex-col justify-center items-center shadow-lg border border-brown-300">
+                            <span class="text-4xl mb-4">💫</span>
+                            <h3 id="reason3Title" class="serif-font font-bold text-xl text-brown-900 focus:outline-none" onblur="updateData('reason3Title', this.innerText)" onclick="event.stopPropagation()">Sederhana Bersamamu</h3>
+                            <p class="text-xs text-brown-600 mt-2">Ketuk untuk membalikkan kartu</p>
+                        </div>
+                        <!-- Back -->
+                        <div class="card-back absolute w-full h-full bg-brown-600 text-brown-100 rounded-3xl p-6 flex flex-col justify-center items-center shadow-lg transform rotate-Y-180">
+                            <p id="reason3Text" class="text-sm leading-relaxed focus:outline-none" onblur="updateData('reason3Text', this.innerText)" onclick="event.stopPropagation()">"Bersamamu, percakapan tanpa arah dan hening pun terasa begitu berharga. Kamu membuktikan bahwa kebahagiaan sejati tidak memerlukan hal mewah, melainkan kehadiranmu."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR JOURNEY TIMELINE -->
+    <section class="py-24 px-6 max-w-4xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="serif-font text-4xl font-bold text-brown-800 mb-3">Our Love Timeline</h2>
+            <p class="text-brown-600 italic">Setiap momen bersamamu adalah lembaran berharga di dalam hidupku.</p>
+        </div>
+
+        <div class="relative border-l-2 border-brown-300 ml-4 md:ml-32">
+            <!-- Dynamic Container for Timeline items -->
+            <div id="timelineContainer" class="space-y-12"><div class="relative pl-8 md:pl-24 transition-all duration-300 hover:scale-[1.01]">
+                    <div class="absolute left-[-9px] md:left-[21px] top-6 w-4.5 h-4.5 rounded-full bg-brown-700 border-4 border-brown-200"></div>
+                    
+                    <div class="absolute left-[-110px] top-4 w-28 text-right hidden md:block">
+                        <span onblur="updateTimelineEvent(1, 'date', this.innerText)" class="text-xs font-bold text-brown-600 focus:outline-none">14 Februari 2026</span>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl shadow-lg border border-brown-200 flex flex-col md:flex-row gap-6">
+                        <div class="md:hidden">
+                            <span onblur="updateTimelineEvent(1, 'date', this.innerText)" class="inline-block bg-brown-200 text-brown-800 text-xs px-3 py-1 rounded-full font-bold mb-2 focus:outline-none">14 Februari 2026</span>
+                        </div>
+
+                        <div class="w-full md:w-1/3 aspect-video md:aspect-square bg-brown-200 rounded-2xl overflow-hidden relative group">
+                            <img id="timelineImg-1" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23EADBC8'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%238B5E3C' text-anchor='middle'>Klik Ganti Foto</text></svg>" class="w-full h-full object-cover" alt="Momen">
+                            
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center cursor-pointer" onclick="triggerTimelineImgUpload(1)">
+                        <span class="text-white text-xs font-bold flex items-center gap-1"><i class="fa-solid fa-image-polaroid"></i> Ganti Foto</span>
+                    </div>
+                
+                        </div>
+
+                        <div class="flex-1">
+                            <div class="flex justify-between items-start">
+                                <h3 onblur="updateTimelineEvent(1, 'title', this.innerText)" class="serif-font font-bold text-lg md:text-xl text-brown-800 p-1 mb-2">First Day We Met 🌸</h3>
+                                
+                    
+                
+                            </div>
+                            <p onblur="updateTimelineEvent(1, 'description', this.innerHTML)" class="text-sm text-brown-600 leading-relaxed p-1">Hari pertama kita bertemu tatap muka langsung. Pertemuan singkat yang mengubah cara pandangku terhadap dunia selamanya.</p>
+                        </div>
+                    </div>
+                </div><div class="relative pl-8 md:pl-24 transition-all duration-300 hover:scale-[1.01]">
+                    <div class="absolute left-[-9px] md:left-[21px] top-6 w-4.5 h-4.5 rounded-full bg-brown-700 border-4 border-brown-200"></div>
+                    
+                    <div class="absolute left-[-110px] top-4 w-28 text-right hidden md:block">
+                        <span onblur="updateTimelineEvent(2, 'date', this.innerText)" class="text-xs font-bold text-brown-600 focus:outline-none">14 Maret 2026</span>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl shadow-lg border border-brown-200 flex flex-col md:flex-row gap-6">
+                        <div class="md:hidden">
+                            <span onblur="updateTimelineEvent(2, 'date', this.innerText)" class="inline-block bg-brown-200 text-brown-800 text-xs px-3 py-1 rounded-full font-bold mb-2 focus:outline-none">14 Maret 2026</span>
+                        </div>
+
+                        <div class="w-full md:w-1/3 aspect-video md:aspect-square bg-brown-200 rounded-2xl overflow-hidden relative group">
+                            <img id="timelineImg-2" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23EADBC8'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%238B5E3C' text-anchor='middle'>Klik Ganti Foto</text></svg>" class="w-full h-full object-cover" alt="Momen">
+                            
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center cursor-pointer" onclick="triggerTimelineImgUpload(2)">
+                        <span class="text-white text-xs font-bold flex items-center gap-1"><i class="fa-solid fa-image-polaroid"></i> Ganti Foto</span>
+                    </div>
+                
+                        </div>
+
+                        <div class="flex-1">
+                            <div class="flex justify-between items-start">
+                                <h3 onblur="updateTimelineEvent(2, 'title', this.innerText)" class="serif-font font-bold text-lg md:text-xl text-brown-800 p-1 mb-2">The Heartbeat Confession 💖</h3>
+                                
+                    
+                
+                            </div>
+                            <p onblur="updateTimelineEvent(2, 'description', this.innerHTML)" class="text-sm text-brown-600 leading-relaxed p-1">Malam syahdu penuh keberanian saat kita memutuskan untuk saling melangkah beriringan di bawah langit bertabur bintang.</p>
+                        </div>
+                    </div>
+                </div></div>
+
+            <!-- Add Timeline Event Control -->
+            
+        </div>
+    </section>
+
+    <!-- PHOTO GALLERY -->
+    <section class="py-24 px-6 bg-brown-100 border-t border-brown-300/20">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="serif-font text-4xl font-bold text-brown-800 mb-3">Memory Box</h2>
+                <p class="text-brown-600 italic">Abadikan setiap tawa, perjalanan, dan tatapan manis kita.</p>
+            </div>
+
+            <!-- Add New Image Control -->
+            
+
+            <!-- Gallery Grid -->
+            <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"><div class="group relative aspect-square bg-brown-200 rounded-3xl overflow-hidden shadow-md border border-brown-300/40 hover:scale-[1.03] transition duration-300">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23C0A080'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%23FDFBF7' text-anchor='middle'>Ubah Foto</text></svg>" class="w-full h-full object-cover" alt="Galeri">
+                    
+                    <div class="absolute inset-0 bg-brown-900/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+                        
+                    </div>
+                
+                </div><div class="group relative aspect-square bg-brown-200 rounded-3xl overflow-hidden shadow-md border border-brown-300/40 hover:scale-[1.03] transition duration-300">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23C0A080'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%23FDFBF7' text-anchor='middle'>Ubah Foto</text></svg>" class="w-full h-full object-cover" alt="Galeri">
+                    
+                    <div class="absolute inset-0 bg-brown-900/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+                        
+                    </div>
+                
+                </div><div class="group relative aspect-square bg-brown-200 rounded-3xl overflow-hidden shadow-md border border-brown-300/40 hover:scale-[1.03] transition duration-300">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23C0A080'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%23FDFBF7' text-anchor='middle'>Ubah Foto</text></svg>" class="w-full h-full object-cover" alt="Galeri">
+                    
+                    <div class="absolute inset-0 bg-brown-900/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+                        
+                    </div>
+                
+                </div><div class="group relative aspect-square bg-brown-200 rounded-3xl overflow-hidden shadow-md border border-brown-300/40 hover:scale-[1.03] transition duration-300">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23C0A080'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%23FDFBF7' text-anchor='middle'>Ubah Foto</text></svg>" class="w-full h-full object-cover" alt="Galeri">
+                    
+                    <div class="absolute inset-0 bg-brown-900/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+                        
+                    </div>
+                
+                </div></div>
+        </div>
+    </section>
+
+    <!-- THE LOVE LETTERS (Interactive Envelopes) -->
+    <section class="py-24 px-6 bg-brown-200/30">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="serif-font text-4xl font-bold text-brown-800 mb-3">Surat Rahasia Untukmu</h2>
+                <p class="text-brown-600 italic">Bukalah satu per satu amplop di bawah ini untuk membaca surat kecil dari hatiku.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Envelope 1 -->
+                <div class="bg-white p-6 rounded-3xl shadow-xl border border-brown-300/40 flex flex-col items-center relative overflow-hidden group">
+                    <div class="text-5xl text-brown-600 mb-4 animate-bounce"><i class="fa-solid fa-envelope"></i></div>
+                    <h3 id="letter1Title" class="serif-font font-bold text-lg mb-2 text-brown-800 focus:outline-none text-center w-full" onblur="updateData('letter1Title', this.innerText)">Kenapa Aku Sayang Kamu</h3>
+                    <p class="text-xs text-brown-500 mb-6 text-center">Sebuah alasan sederhana tentang detak jantung ini.</p>
+                    <button onclick="openLetterModal(1)" class="bg-brown-600 hover:bg-brown-700 text-brown-50 text-xs px-4 py-2 rounded-full transition w-full font-bold">Buka Surat</button>
+                </div>
+
+                <!-- Envelope 2 -->
+                <div class="bg-white p-6 rounded-3xl shadow-xl border border-brown-300/40 flex flex-col items-center relative overflow-hidden group">
+                    <div class="text-5xl text-brown-600 mb-4 animate-bounce" style="animation-delay: 0.2s"><i class="fa-solid fa-envelope-open-text"></i></div>
+                    <h3 id="letter2Title" class="serif-font font-bold text-lg mb-2 text-brown-800 focus:outline-none text-center w-full" onblur="updateData('letter2Title', this.innerText)">Maaf dan Terima Kasih</h3>
+                    <p class="text-xs text-brown-500 mb-6 text-center">Hal penting yang ingin kusampaikan padamu secara tulus.</p>
+                    <button onclick="openLetterModal(2)" class="bg-brown-600 hover:bg-brown-700 text-brown-50 text-xs px-4 py-2 rounded-full transition w-full font-bold">Buka Surat</button>
+                </div>
+
+                <!-- Envelope 3 -->
+                <div class="bg-white p-6 rounded-3xl shadow-xl border border-brown-300/40 flex flex-col items-center relative overflow-hidden group">
+                    <div class="text-5xl text-brown-600 mb-4 animate-bounce" style="animation-delay: 0.4s"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3 id="letter3Title" class="serif-font font-bold text-lg mb-2 text-brown-800 focus:outline-none text-center w-full" onblur="updateData('letter3Title', this.innerText)">Harapan Masa Depan</h3>
+                    <p class="text-xs text-brown-500 mb-6 text-center">Mimpi-mimpi kecil bersamamu yang ingin kuwujudkan.</p>
+                    <button onclick="openLetterModal(3)" class="bg-brown-600 hover:bg-brown-700 text-brown-50 text-xs px-4 py-2 rounded-full transition w-full font-bold">Buka Surat</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE LOVE BOARD (Sticky Notes Section) -->
+    <section class="py-24 px-6 bg-brown-50 relative overflow-hidden">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="serif-font text-4xl font-bold text-brown-800 mb-3">Our Love Message Board</h2>
+                <p class="text-brown-600 italic">Papan pesan penuh dengan janji-janji manis, kata semangat, dan memo kecil cinta kita.</p>
+            </div>
+
+            <!-- Sticky notes container -->
+            <div id="stickyNotesContainer" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mb-12"><div class="bg-amber-100 p-6 rounded-3xl border border-brown-300/40 shadow-lg transform relative transition-transform hover:scale-[1.02]" style="transform: rotate(-2deg);">
+                    <i class="fa-solid fa-thumbtack text-amber-600 absolute -top-2 left-1/2 -translate-x-1/2"></i>
+                    
+                    
+                
+                    <p onblur="updateStickyNoteText(1, this.innerText)" class="text-sm italic text-brown-850 mt-2 focus:outline-none leading-relaxed">"Semangat kerjanya ya cintaku! Capeknya disimpen, besok kita ketemu! 🥰"</p>
+                </div><div class="bg-amber-50 p-6 rounded-3xl border border-brown-300/40 shadow-lg transform relative transition-transform hover:scale-[1.02]" style="transform: rotate(3deg);">
+                    <i class="fa-solid fa-thumbtack text-amber-600 absolute -top-2 left-1/2 -translate-x-1/2"></i>
+                    
+                    
+                
+                    <p onblur="updateStickyNoteText(2, this.innerText)" class="text-sm italic text-brown-850 mt-2 focus:outline-none leading-relaxed">"Jangan lupa makan tepat waktu, aku ga suka lihat kamu lemes! 🍲❤️"</p>
+                </div><div class="bg-amber-100/80 p-6 rounded-3xl border border-brown-300/40 shadow-lg transform relative transition-transform hover:scale-[1.02]" style="transform: rotate(-1deg);">
+                    <i class="fa-solid fa-thumbtack text-amber-600 absolute -top-2 left-1/2 -translate-x-1/2"></i>
+                    
+                    
+                
+                    <p onblur="updateStickyNoteText(3, this.innerText)" class="text-sm italic text-brown-850 mt-2 focus:outline-none leading-relaxed">"Makasih sudah selalu menjadi pendengar setiaku setiap malam. I love you! ✨"</p>
+                </div></div>
+
+            <!-- Input area for new Sticky Notes (Will be hidden on downloaded version) -->
+            
+        </div>
+    </section>
+
+    <!-- FUTURE BUCKET LIST -->
+    <section class="py-24 px-6 max-w-3xl mx-auto">
+        <div class="bg-white p-8 md:p-12 rounded-3xl shadow-xl border border-brown-300/50 relative overflow-hidden">
+            <div class="absolute -top-6 -right-6 w-24 h-24 bg-brown-200/50 rounded-full blur-xl"></div>
+            
+            <div class="relative z-10">
+                <h2 class="serif-font text-3xl font-bold text-brown-800 mb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-list-check text-brown-600"></i> Our Future Bucket List
+                </h2>
+                <p class="text-brown-600 text-sm mb-8 italic">Daftar hal manis yang HARUS kita lakukan bersama suatu saat nanti!</p>
+
+                <!-- Bucket List Container -->
+                <div id="bucketList" class="space-y-4 mb-8"><div class="flex items-center justify-between p-4 rounded-2xl border transition duration-200 bg-white border-brown-200 shadow-sm">
+                    <div class="flex items-center gap-3 flex-1 mr-4">
+                        <input type="checkbox" onchange="toggleBucketStatus(0)" class="w-5 h-5 rounded text-brown-600 focus:ring-brown-500 cursor-pointer accent-brown-600">
+                        <span onblur="updateBucketText(0, this.innerText)" class="text-sm text-brown-800 focus:outline-none flex-1 font-semibold">Nonton konser musik berdua</span>
+                    </div>
+                    
+                    
+                
+                </div><div class="flex items-center justify-between p-4 rounded-2xl border transition duration-200 bg-brown-100/50 border-brown-200">
+                    <div class="flex items-center gap-3 flex-1 mr-4">
+                        <input type="checkbox" checked="" onchange="toggleBucketStatus(1)" class="w-5 h-5 rounded text-brown-600 focus:ring-brown-500 cursor-pointer accent-brown-600">
+                        <span onblur="updateBucketText(1, this.innerText)" class="text-sm text-brown-800 focus:outline-none flex-1 line-through text-brown-400 font-medium">Masak makan malam bersama di hari libur</span>
+                    </div>
+                    
+                    
+                
+                </div><div class="flex items-center justify-between p-4 rounded-2xl border transition duration-200 bg-white border-brown-200 shadow-sm">
+                    <div class="flex items-center gap-3 flex-1 mr-4">
+                        <input type="checkbox" onchange="toggleBucketStatus(2)" class="w-5 h-5 rounded text-brown-600 focus:ring-brown-500 cursor-pointer accent-brown-600">
+                        <span onblur="updateBucketText(2, this.innerText)" class="text-sm text-brown-800 focus:outline-none flex-1 font-semibold">Bikepacking atau camping santai di lereng gunung</span>
+                    </div>
+                    
+                    
+                
+                </div></div>
+
+                <!-- Add List Item Control -->
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE COUPLE QUIZ -->
+    <section class="py-24 px-6 bg-brown-800 text-brown-100">
+        <div class="max-w-2xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-brown-300 uppercase tracking-widest text-xs font-bold bg-brown-700/60 px-4 py-1.5 rounded-full inline-block mb-3">Quiz Seru</span>
+                <h2 class="serif-font text-3xl md:text-4xl font-bold mb-3">How Well Do You Know Us?</h2>
+                <p class="text-brown-300 text-sm italic">Coba jawab kuis kecil ini dan lihat seberapa tajam ingatanmu!</p>
+            </div>
+
+            <!-- Quiz Card -->
+            <div class="bg-brown-700 p-8 rounded-3xl shadow-2xl border border-brown-600/50 relative">
+                <div class="absolute top-4 right-6 text-brown-400 text-xs font-semibold">
+                    Pertanyaan <span id="quizCounter">1</span>/3
+                </div>
+
+                
+
+                <!-- Editable Question -->
+                <h3 id="quizQuestion" class="text-lg md:text-xl font-bold mb-8 text-white p-2" onblur="updateQuizQuestion(this.innerText)">Di mana tempat pertama kali kita bertemu untuk kencan resmi?</h3>
+
+                <!-- Options -->
+                <div class="space-y-4">
+                    <button onclick="selectAnswer(1)" class="w-full text-left bg-brown-800 hover:bg-brown-600 px-5 py-4 rounded-xl transition border border-brown-600 hover:border-brown-400 flex items-center justify-between group text-white">
+                        <span id="quizOption1" class="focus:outline-none" onblur="updateQuizOption(1, this.innerText)">Taman Kota</span>
+                        <i class="fa-regular fa-circle text-brown-500 group-hover:text-brown-300"></i>
+                    </button>
+                    <button onclick="selectAnswer(2)" class="w-full text-left bg-brown-800 hover:bg-brown-600 px-5 py-4 rounded-xl transition border border-brown-600 hover:border-brown-400 flex items-center justify-between group text-white">
+                        <span id="quizOption2" class="focus:outline-none" onblur="updateQuizOption(2, this.innerText)">Kafe Cokelat Hangat</span>
+                        <i class="fa-regular fa-circle text-brown-500 group-hover:text-brown-300"></i>
+                    </button>
+                    <button onclick="selectAnswer(3)" class="w-full text-left bg-brown-800 hover:bg-brown-600 px-5 py-4 rounded-xl transition border border-brown-600 hover:border-brown-400 flex items-center justify-between group text-white">
+                        <span id="quizOption3" class="focus:outline-none" onblur="updateQuizOption(3, this.innerText)">Bioskop Favorit Kita</span>
+                        <i class="fa-regular fa-circle text-brown-500 group-hover:text-brown-300"></i>
+                    </button>
+                </div>
+
+                <!-- Answer configuration panel for the Editor -->
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SIGNATURE -->
+    <footer class="py-16 text-center bg-brown-900 text-brown-300 px-6 border-t border-brown-800">
+        <div class="max-w-md mx-auto">
+            <div class="text-3xl text-brown-400 mb-4 animate-pulse"><i class="fa-solid fa-heart"></i></div>
+            <h3 id="footerName" class="serif-font text-xl font-bold text-brown-100 mb-2 focus:outline-none" onblur="updateData('footerName', this.innerText)">Always &amp; Forever Yours</h3>
+            <p class="text-xs text-brown-400 italic mb-6">"Dibuat dengan segenap cinta, dirancang dengan sejuta keindahan."</p>
+            <p class="text-xxs text-brown-500 tracking-widest uppercase">© 2026 MENSIVE MEMORY BOX. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE MODALS -->
+
+    <!-- LETTER MODAL (Untuk Membaca & Mengedit Surat Cinta) -->
+    <div id="letterModal" class="fixed inset-0 bg-neutral-950/80 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-[#FCF8F2] w-full max-w-xl rounded-3xl shadow-2xl border border-brown-300 overflow-hidden transform scale-95 transition-transform duration-300 max-h-[85vh] flex flex-col">
+            <!-- Modal Header -->
+            <div class="bg-brown-800 text-brown-100 px-6 py-4 flex justify-between items-center">
+                <span id="letterModalHeaderTitle" class="serif-font font-bold text-lg flex items-center gap-2"><i class="fa-solid fa-heart"></i> Surat Spesial Untukmu</span>
+                <button onclick="closeLetterModal()" class="text-brown-300 hover:text-white transition text-lg"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <!-- Letter Sheet (Scrollable) -->
+            <div class="p-8 md:p-10 overflow-y-auto flex-1 font-serif text-brown-900 bg-[radial-gradient(#e5e7eb_1px,transparent_1px)] [background-size:16px_16px]">
+                <div class="border-b border-brown-300 pb-3 mb-6 flex justify-between items-center text-xs text-brown-500 font-sans">
+                    <span>Untuk: Kesayanganku ❤️</span>
+                    <span id="letterDate">Mei 2026</span>
+                </div>
+                <!-- Interactive editable letter body -->
+                <div id="letterBodyContent" class="p-3 leading-relaxed whitespace-pre-wrap min-h-[300px]" onblur="saveCurrentLetterText()">
+                    Tulis kata-kata manismu di sini...
+                </div>
+            </div>
+            <!-- Modal Footer -->
+            <div class="bg-brown-100 px-6 py-4 flex justify-between items-center border-t border-brown-200">
+                <span id="letterModalFooterNote" class="text-xxs text-brown-500 font-sans italic">Dibaca dengan penuh kehangatan.</span>
+                <button onclick="closeLetterModal()" class="bg-brown-700 hover:bg-brown-800 text-brown-50 px-5 py-2 rounded-xl text-xs font-bold transition">Selesai &amp; Simpan</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- NOTIFICATION POPUP -->
+    <div id="toastNotification" class="fixed bottom-6 right-6 bg-brown-950 text-brown-50 px-5 py-3 rounded-2xl shadow-2xl z-50 transform translate-y-20 opacity-0 transition-all duration-300 flex items-center gap-3 border border-brown-700" style="transform: translateY(0px); opacity: 1;">
+        <span class="w-2 h-2 rounded-full bg-amber-500 animate-ping"></span>
+        <span id="toastMessage" class="text-xs font-semibold">Mengunci mode editor &amp; mempersiapkan file untuk pasangan Anda...</span>
+    </div>
+
+    <!-- INTERNAL DATA ARCHITECTURE & JAVASCRIPT LOGIC -->
+    <script>
+                    
+// Locked viewmode state injected during packaging
+                    window.__PERSISTED_MENSIVE_DATA__ = {"isViewMode":true,"anniversaryDate":"2026-02-14","heroTitle":"Happy 3rd Month, My Favorite Human!","heroSubtitle":"\"Hari ini, esok, dan selamanya. Terima kasih sudah menjadi bagian terindah dari duniaku yang biasa-biasa saja.\"","songTitle":"Perfect - Ed Sheeran","audioSource":"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3","reason1Title":"Caramu Tersenyum","reason1Text":"\"Senyumanmu adalah hal pertama yang mencerahkan hariku yang paling mendung sekalipun. Di dalam senyumanmu, aku menemukan rumah tempat jiwaku ingin menetap selamanya.\"","reason2Title":"Kesabarannya Hatimu","reason2Text":"\"Caramu memahamiku di saat aku sulit dipahami adalah hadiah terindah yang pernah kuterima. Terima kasih sudah selalu sabar dan membimbing hatiku dengan kelembutanmu.\"","reason3Title":"Sederhana Bersamamu","reason3Text":"\"Bersamamu, percakapan tanpa arah dan hening pun terasa begitu berharga. Kamu membuktikan bahwa kebahagiaan sejati tidak memerlukan hal mewah, melainkan kehadiranmu.\"","letter1Title":"Kenapa Aku Sayang Kamu","letter1Text":"Dear Sayang,\n\nAda begitu banyak hal kecil yang membuatku selalu bersyukur memilikimu. Mulai dari caramu tersenyum ketika menyapaku, suaramu yang menenangkan saat aku sedang lelah, hingga kesabaranmu menghadapi segala kekanak-kanakanku.\n\nAku mencintaimu bukan hanya karena siapa dirimu, tapi juga karena caramu membuatku merasa sangat dihargai dan dicintai setiap hari.\n\nSelamat hari perayaan bulanan kita yang indah ya sayang! ❤️","letter2Title":"Maaf dan Terima Kasih","letter2Text":"Halo Sayangku,\n\nLewat surat kecil ini, aku ingin mengucapkan terima kasih yang tak terhingga karena selalu bertahan di sisiku. Terima kasih sudah menerima kekuranganku dengan sabar.\n\nMaafkan aku ya jika kadang masih sering keras kepala, egois, atau tidak sengaja membuatmu kesal. Aku berjanji akan terus belajar menjadi seseorang yang lebih baik untukmu setiap harinya.\n\nPeluk hangat dari jauh! 🤗","letter3Title":"Harapan Masa Depan","letter3Text":"Hei Masa Depanku,\n\nAku punya sejuta mimpi kecil untuk kita. Aku ingin menikmati ribuan senja lagi dengan kepalaku bersandar di pundakmu, berkendara menyusuri jalanan malam tanpa arah tujuan yang pasti, dan menata masa depan bersama di bawah satu atap yang hangat.\n\nTetap genggam tanganku erat-erat ya. Kita hadapi dunia dan segala rahasianya bersama-sama. Aku sangat menyayangimu! ✨","footerName":"Always & Forever Yours","timelineEvents":[{"id":1,"date":"14 Februari 2026","title":"First Day We Met 🌸","description":"Hari pertama kita bertemu tatap muka langsung. Pertemuan singkat yang mengubah cara pandangku terhadap dunia selamanya.","image":"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23EADBC8'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%238B5E3C' text-anchor='middle'>Klik Ganti Foto</text></svg>"},{"id":2,"date":"14 Maret 2026","title":"The Heartbeat Confession 💖","description":"Malam syahdu penuh keberanian saat kita memutuskan untuk saling melangkah beriringan di bawah langit bertabur bintang.","image":"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23EADBC8'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%238B5E3C' text-anchor='middle'>Klik Ganti Foto</text></svg>"}],"galleryImages":["data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23C0A080'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%23FDFBF7' text-anchor='middle'>Ubah Foto</text></svg>","data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23C0A080'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%23FDFBF7' text-anchor='middle'>Ubah Foto</text></svg>","data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23C0A080'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%23FDFBF7' text-anchor='middle'>Ubah Foto</text></svg>","data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23C0A080'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%23FDFBF7' text-anchor='middle'>Ubah Foto</text></svg>"],"stickyNotes":[{"id":1,"text":"Semangat kerjanya ya cintaku! Capeknya disimpen, besok kita ketemu! 🥰","rotation":-2,"color":"bg-amber-100"},{"id":2,"text":"Jangan lupa makan tepat waktu, aku ga suka lihat kamu lemes! 🍲❤️","rotation":3,"color":"bg-amber-50"},{"id":3,"text":"Makasih sudah selalu menjadi pendengar setiaku setiap malam. I love you! ✨","rotation":-1,"color":"bg-amber-100/80"}],"bucketListItems":[{"text":"Nonton konser musik berdua","completed":false},{"text":"Masak makan malam bersama di hari libur","completed":true},{"text":"Bikepacking atau camping santai di lereng gunung","completed":false}],"quizzes":[{"id":1,"question":"Di mana tempat pertama kali kita bertemu untuk kencan resmi?","options":["Taman Kota","Kafe Cokelat Hangat","Bioskop Favorit Kita"],"correct":2},{"id":2,"question":"Siapa di antara kita yang biasanya paling gengsian?","options":["Kamu lah!","Jelas Aku","Sama-sama gengsian parah"],"correct":1},{"id":3,"question":"Apa makanan favorit yang selalu kita pesan kalau makan bersama?","options":["Nasi Goreng Spesial","Ramen Kuah Pedas","Ayam Bakar Madu"],"correct":3}]};
+                
+        // Central data state that holds all edited fields.
+        let mensiveState = {
+            isViewMode: false, // Default is edit mode for the builder. This will be forced to true in downloaded HTML.
+            anniversaryDate: "2026-02-14",
+            heroTitle: "Happy 3rd Month, My Favorite Human!",
+            heroSubtitle: '"Hari ini, esok, dan selamanya. Terima kasih sudah menjadi bagian terindah dari duniaku yang biasa-biasa saja."',
+            songTitle: "Perfect - Ed Sheeran",
+            audioSource: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+            reason1Title: "Caramu Tersenyum",
+            reason1Text: '"Senyumanmu adalah hal pertama yang mencerahkan hariku yang paling mendung sekalipun. Di dalam senyumanmu, aku menemukan rumah tempat jiwaku ingin menetap selamanya."',
+            reason2Title: "Kesabarannya Hatimu",
+            reason2Text: '"Caramu memahamiku di saat aku sulit dipahami adalah hadiah terindah yang pernah kuterima. Terima kasih sudah selalu sabar dan membimbing hatiku dengan kelembutanmu."',
+            reason3Title: "Sederhana Bersamamu",
+            reason3Text: '"Bersamamu, percakapan tanpa arah dan hening pun terasa begitu berharga. Kamu membuktikan bahwa kebahagiaan sejati tidak memerlukan hal mewah, melainkan kehadiranmu."',
+            letter1Title: "Kenapa Aku Sayang Kamu",
+            letter1Text: "Dear Sayang,\n\nAda begitu banyak hal kecil yang membuatku selalu bersyukur memilikimu. Mulai dari caramu tersenyum ketika menyapaku, suaramu yang menenangkan saat aku sedang lelah, hingga kesabaranmu menghadapi segala kekanak-kanakanku.\n\nAku mencintaimu bukan hanya karena siapa dirimu, tapi juga karena caramu membuatku merasa sangat dihargai dan dicintai setiap hari.\n\nSelamat hari perayaan bulanan kita yang indah ya sayang! ❤️",
+            letter2Title: "Maaf dan Terima Kasih",
+            letter2Text: "Halo Sayangku,\n\nLewat surat kecil ini, aku ingin mengucapkan terima kasih yang tak terhingga karena selalu bertahan di sisiku. Terima kasih sudah menerima kekuranganku dengan sabar.\n\nMaafkan aku ya jika kadang masih sering keras kepala, egois, atau tidak sengaja membuatmu kesal. Aku berjanji akan terus belajar menjadi seseorang yang lebih baik untukmu setiap harinya.\n\nPeluk hangat dari jauh! 🤗",
+            letter3Title: "Harapan Masa Depan",
+            letter3Text: "Hei Masa Depanku,\n\nAku punya sejuta mimpi kecil untuk kita. Aku ingin menikmati ribuan senja lagi dengan kepalaku bersandar di pundakmu, berkendara menyusuri jalanan malam tanpa arah tujuan yang pasti, dan menata masa depan bersama di bawah satu atap yang hangat.\n\nTetap genggam tanganku erat-erat ya. Kita hadapi dunia dan segala rahasianya bersama-sama. Aku sangat menyayangimu! ✨",
+            footerName: "Always & Forever Yours",
+            timelineEvents: [
+                {
+                    id: 1,
+                    date: "14 Februari 2026",
+                    title: "First Day We Met 🌸",
+                    description: "Hari pertama kita bertemu tatap muka langsung. Pertemuan singkat yang mengubah cara pandangku terhadap dunia selamanya.",
+                    image: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23EADBC8'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%238B5E3C' text-anchor='middle'>Klik Ganti Foto</text></svg>"
+                },
+                {
+                    id: 2,
+                    date: "14 Maret 2026",
+                    title: "The Heartbeat Confession 💖",
+                    description: "Malam syahdu penuh keberanian saat kita memutuskan untuk saling melangkah beriringan di bawah langit bertabur bintang.",
+                    image: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23EADBC8'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%238B5E3C' text-anchor='middle'>Klik Ganti Foto</text></svg>"
+                }
+            ],
+            galleryImages: [
+                "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23C0A080'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%23FDFBF7' text-anchor='middle'>Ubah Foto</text></svg>",
+                "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23C0A080'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%23FDFBF7' text-anchor='middle'>Ubah Foto</text></svg>",
+                "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23C0A080'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%23FDFBF7' text-anchor='middle'>Ubah Foto</text></svg>",
+                "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23C0A080'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%23FDFBF7' text-anchor='middle'>Ubah Foto</text></svg>"
+            ],
+            stickyNotes: [
+                { id: 1, text: "Semangat kerjanya ya cintaku! Capeknya disimpen, besok kita ketemu! 🥰", rotation: -2, color: "bg-amber-100" },
+                { id: 2, text: "Jangan lupa makan tepat waktu, aku ga suka lihat kamu lemes! 🍲❤️", rotation: 3, color: "bg-amber-50" },
+                { id: 3, text: "Makasih sudah selalu menjadi pendengar setiaku setiap malam. I love you! ✨", rotation: -1, color: "bg-amber-100/80" }
+            ],
+            bucketListItems: [
+                { text: "Nonton konser musik berdua", completed: false },
+                { text: "Masak makan malam bersama di hari libur", completed: true },
+                { text: "Bikepacking atau camping santai di lereng gunung", completed: false }
+            ],
+            quizzes: [
+                {
+                    id: 1,
+                    question: "Di mana tempat pertama kali kita bertemu untuk kencan resmi?",
+                    options: ["Taman Kota", "Kafe Cokelat Hangat", "Bioskop Favorit Kita"],
+                    correct: 2
+                },
+                {
+                    id: 2,
+                    question: "Siapa di antara kita yang biasanya paling gengsian?",
+                    options: ["Kamu lah!", "Jelas Aku", "Sama-sama gengsian parah"],
+                    correct: 1
+                },
+                {
+                    id: 3,
+                    question: "Apa makanan favorit yang selalu kita pesan kalau makan bersama?",
+                    options: ["Nasi Goreng Spesial", "Ramen Kuah Pedas", "Ayam Bakar Madu"],
+                    correct: 3
+                }
+            ]
+        };
+
+        let activeLetterIdx = 1;
+        let currentQuizIndex = 0;
+        let activeChangingTimelineId = null;
+
+        window.addEventListener('DOMContentLoaded', () => {
+            // Check if there's persisted state injected (this overrides default state on download files)
+            if (window.__PERSISTED_MENSIVE_DATA__) {
+                mensiveState = window.__PERSISTED_MENSIVE_DATA__;
+            }
+
+            // Populate all fields based on state
+            document.getElementById('heroTitle').innerHTML = mensiveState.heroTitle;
+            document.getElementById('heroSubtitle').innerHTML = mensiveState.heroSubtitle;
+            document.getElementById('anniversaryDateInput').value = mensiveState.anniversaryDate;
+            document.getElementById('songTitle').innerText = mensiveState.songTitle;
+            document.getElementById('mainAudio').src = mensiveState.audioSource;
+            document.getElementById('letter1Title').innerText = mensiveState.letter1Title;
+            document.getElementById('letter2Title').innerText = mensiveState.letter2Title;
+            document.getElementById('letter3Title').innerText = mensiveState.letter3Title;
+            
+            document.getElementById('reason1Title').innerText = mensiveState.reason1Title;
+            document.getElementById('reason1Text').innerText = mensiveState.reason1Text;
+            document.getElementById('reason2Title').innerText = mensiveState.reason2Title;
+            document.getElementById('reason2Text').innerText = mensiveState.reason2Text;
+            document.getElementById('reason3Title').innerText = mensiveState.reason3Title;
+            document.getElementById('reason3Text').innerText = mensiveState.reason3Text;
+
+            document.getElementById('footerName').innerText = mensiveState.footerName;
+
+            // Apply viewmode locking (Anti-Edit system)
+            if (mensiveState.isViewMode) {
+                applyAntiEditLockdown();
+            }
+
+            // Render components
+            renderTimeline();
+            renderGallery();
+            renderStickyNotes();
+            renderBucketList();
+            renderQuiz();
+
+            // Set up real-time anniversary clock
+            setInterval(updateCountdownTimer, 1000);
+            updateCountdownTimer();
+
+            // Setup audio progress update
+            const audio = document.getElementById('mainAudio');
+            audio.addEventListener('timeupdate', () => {
+                const pct = (audio.currentTime / audio.duration) * 100;
+                document.getElementById('audioProgressBar').style.width = `${pct}%`;
+            });
+
+            // Set up heart mouse click burst effect
+            document.body.addEventListener('click', (e) => {
+                // Avoid triggers on buttons
+                if (e.target.tagName !== 'BUTTON' && e.target.tagName !== 'INPUT' && e.target.tagName !== 'SELECT' && !e.target.closest('button')) {
+                    createHeartAtCoords(e.pageX, e.pageY);
+                }
+            });
+        });
+
+        function applyAntiEditLockdown() {
+            // Remove editor panels and interactive buttons
+            const elementsToRemove = [
+                'controlPanel', 'addTimelineBtnContainer', 'addGalleryBtnContainer',
+                'stickyNotesInputArea', 'bucketInputArea', 'quizAdminArea', 
+                'quizEditorBadge', 'datePickerContainer'
+            ];
+            elementsToRemove.forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.remove();
+            });
+
+            // Make all editable fields non-editable
+            document.querySelectorAll('[contenteditable="true"]').forEach(el => {
+                el.removeAttribute('contenteditable');
+                // Clean visual outline indicators
+                el.className = el.className.replace(/focus:outline-\S+/g, '');
+            });
+
+            // Lock input/action elements
+            const dateInput = document.getElementById('anniversaryDateInput');
+            if (dateInput) {
+                dateInput.setAttribute('disabled', 'true');
+                dateInput.classList.add('cursor-default');
+            }
+
+            // Change modal subtitle and title to clean viewing style
+            const modalHeader = document.getElementById('letterModalHeaderTitle');
+            if (modalHeader) modalHeader.innerHTML = '<i class="fa-solid fa-heart"></i> Surat Spesial Untukmu';
+            const modalFooterNote = document.getElementById('letterModalFooterNote');
+            if (modalFooterNote) modalFooterNote.innerText = "Dibaca dengan penuh kehangatan.";
+        }
+
+        function createHeartAtCoords(x, y) {
+            const colors = ['text-red-400', 'text-amber-500', 'text-rose-400', 'text-pink-400'];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            const heart = document.createElement('i');
+            heart.className = `fa-solid fa-heart ${randomColor} floating-heart text-xl z-50`;
+            heart.style.left = `${x - 10}px`;
+            heart.style.top = `${y - 10}px`;
+            heart.style.animationDuration = '1.8s';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 1800);
+        }
+
+        // Toast system helper
+        function showToast(message) {
+            const toast = document.getElementById('toastNotification');
+            const msgSpan = document.getElementById('toastMessage');
+            msgSpan.innerText = message;
+            toast.style.transform = 'translateY(0)';
+            toast.style.opacity = '1';
+            setTimeout(() => {
+                toast.style.transform = 'translateY(20px)';
+                toast.style.opacity = '0';
+            }, 3000);
+        }
+
+        // Live updater for key-value fields
+        function updateData(key, value) {
+            if (mensiveState.isViewMode) return;
+            mensiveState[key] = value;
+            showToast("Perubahan teks otomatis tersimpan!");
+        }
+
+        // Date Picker Handler
+        function updateAnniversaryDate(val) {
+            if (mensiveState.isViewMode) return;
+            mensiveState.anniversaryDate = val;
+            updateCountdownTimer();
+            showToast("Tanggal perayaan telah disesuaikan!");
+        }
+
+        function updateCountdownTimer() {
+            const startDateStr = mensiveState.anniversaryDate;
+            if (!startDateStr) return;
+
+            const startDate = new Date(startDateStr);
+            const now = new Date();
+            let diffMs = now - startDate;
+            
+            if (diffMs < 0) {
+                diffMs = Math.abs(diffMs);
+            }
+
+            const totalSeconds = Math.floor(diffMs / 1000);
+            const totalMinutes = Math.floor(totalSeconds / 60);
+            const totalHours = Math.floor(totalMinutes / 60);
+            const days = Math.floor(totalHours / 24);
+
+            const hours = totalHours % 24;
+            const minutes = totalMinutes % 60;
+            const seconds = totalSeconds % 60;
+
+            document.getElementById('countDays').innerText = days.toString().padStart(2, '0');
+            document.getElementById('countHours').innerText = hours.toString().padStart(2, '0');
+            document.getElementById('countMinutes').innerText = minutes.toString().padStart(2, '0');
+            document.getElementById('countSeconds').innerText = seconds.toString().padStart(2, '0');
+        }
+
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        /* --- FLIPPING CARDS --- */
+        function flipCard(cardEl) {
+            const inner = cardEl.querySelector('.card-inner');
+            inner.classList.toggle('card-flipped');
+        }
+
+        /* --- AUDIO PLAYER HANDLERS --- */
+        function togglePlayMusic() {
+            const audio = document.getElementById('mainAudio');
+            const playIcon = document.getElementById('playIcon');
+            const vinyl = document.getElementById('vinylDisk');
+            const arm = document.getElementById('toneArm');
+
+            if (audio.paused) {
+                audio.play().then(() => {
+                    playIcon.className = "fa-solid fa-pause";
+                    vinyl.classList.remove('animate-spin-paused');
+                    arm.style.transform = "rotate(0deg)";
+                    showToast("Lagu cinta kita diputar 🎵");
+                }).catch(e => {
+                    showToast("Interaksi browser diperlukan untuk memutar audio.");
+                });
+            } else {
+                audio.pause();
+                playIcon.className = "fa-solid fa-play";
+                vinyl.classList.add('animate-spin-paused');
+                arm.style.transform = "rotate(25deg)";
+                showToast("Lagu dijeda");
+            }
+        }
+
+        function seekAudio(e) {
+            const audio = document.getElementById('mainAudio');
+            const bar = e.currentTarget;
+            const rect = bar.getBoundingClientRect();
+            const clickX = e.clientX - rect.left;
+            const width = rect.width;
+            const percentage = clickX / width;
+            audio.currentTime = percentage * audio.duration;
+        }
+
+        function changeVolume(amount) {
+            const audio = document.getElementById('mainAudio');
+            audio.volume = Math.min(1, Math.max(0, audio.volume + amount));
+            showToast(`Volume: ${Math.round(audio.volume * 100)}%`);
+        }
+
+        function triggerAudioUpload() {
+            document.getElementById('audioUploadInput').click();
+        }
+
+        function handleAudioUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            if (file.size > 12 * 1024 * 1024) {
+                alert("File audio terlalu besar! Batas ukuran maksimal file audio adalah 12MB.");
+                return;
+            }
+
+            const reader = new FileReader();
+            showToast("Memproses lagu baru...");
+            reader.onload = function(e) {
+                const base64Audio = e.target.result;
+                mensiveState.audioSource = base64Audio;
+                
+                const audio = document.getElementById('mainAudio');
+                audio.src = base64Audio;
+                
+                const formattedTitle = file.name.replace(/\.[^/.]+$/, "");
+                mensiveState.songTitle = formattedTitle;
+                document.getElementById('songTitle').innerText = formattedTitle;
+                
+                showToast("Lagu baru berhasil disematkan!");
+                togglePlayMusic();
+            };
+            reader.readAsDataURL(file);
+        }
+
+        /* --- TIMELINE --- */
+        function renderTimeline() {
+            const container = document.getElementById('timelineContainer');
+            container.innerHTML = "";
+
+            mensiveState.timelineEvents.forEach((event, index) => {
+                const card = document.createElement('div');
+                card.className = "relative pl-8 md:pl-24 transition-all duration-300 hover:scale-[1.01]";
+                
+                const deleteBtnHtml = mensiveState.isViewMode ? '' : `
+                    <button onclick="deleteTimelineEvent(${event.id})" class="text-red-500 hover:text-red-700 transition text-sm p-1" title="Hapus momen ini"><i class="fa-solid fa-trash"></i></button>
+                `;
+
+                const editOverlayHtml = mensiveState.isViewMode ? '' : `
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center cursor-pointer" onclick="triggerTimelineImgUpload(${event.id})">
+                        <span class="text-white text-xs font-bold flex items-center gap-1"><i class="fa-solid fa-image-polaroid"></i> Ganti Foto</span>
+                    </div>
+                `;
+
+                card.innerHTML = `
+                    <div class="absolute left-[-9px] md:left-[21px] top-6 w-4.5 h-4.5 rounded-full bg-brown-700 border-4 border-brown-200"></div>
+                    
+                    <div class="absolute left-[-110px] top-4 w-28 text-right hidden md:block">
+                        <span ${mensiveState.isViewMode ? '' : 'contenteditable="true"'} onblur="updateTimelineEvent(${event.id}, 'date', this.innerText)" class="text-xs font-bold text-brown-600 focus:outline-none">${event.date}</span>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl shadow-lg border border-brown-200 flex flex-col md:flex-row gap-6">
+                        <div class="md:hidden">
+                            <span ${mensiveState.isViewMode ? '' : 'contenteditable="true"'} onblur="updateTimelineEvent(${event.id}, 'date', this.innerText)" class="inline-block bg-brown-200 text-brown-800 text-xs px-3 py-1 rounded-full font-bold mb-2 focus:outline-none">${event.date}</span>
+                        </div>
+
+                        <div class="w-full md:w-1/3 aspect-video md:aspect-square bg-brown-200 rounded-2xl overflow-hidden relative group">
+                            <img id="timelineImg-${event.id}" src="${event.image}" class="w-full h-full object-cover" alt="Momen">
+                            ${editOverlayHtml}
+                        </div>
+
+                        <div class="flex-1">
+                            <div class="flex justify-between items-start">
+                                <h3 ${mensiveState.isViewMode ? '' : 'contenteditable="true"'} onblur="updateTimelineEvent(${event.id}, 'title', this.innerText)" class="serif-font font-bold text-lg md:text-xl text-brown-800 ${mensiveState.isViewMode ? '' : 'focus:outline-dashed focus:outline-1 focus:outline-brown-300'} p-1 mb-2">${event.title}</h3>
+                                ${deleteBtnHtml}
+                            </div>
+                            <p ${mensiveState.isViewMode ? '' : 'contenteditable="true"'} onblur="updateTimelineEvent(${event.id}, 'description', this.innerHTML)" class="text-sm text-brown-600 leading-relaxed ${mensiveState.isViewMode ? '' : 'focus:outline-dashed focus:outline-1 focus:outline-brown-300'} p-1">${event.description}</p>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function updateTimelineEvent(id, field, value) {
+            if (mensiveState.isViewMode) return;
+            const ev = mensiveState.timelineEvents.find(e => e.id === id);
+            if (ev) {
+                ev[field] = value;
+                showToast("Perjalanan cinta kita telah diperbarui!");
+            }
+        }
+
+        function addNewTimelineEvent() {
+            if (mensiveState.isViewMode) return;
+            const nextId = mensiveState.timelineEvents.length > 0 ? Math.max(...mensiveState.timelineEvents.map(e => e.id)) + 1 : 1;
+            mensiveState.timelineEvents.push({
+                id: nextId,
+                date: "Atur tanggal baru",
+                title: "Momen Manis Baru 🎉",
+                description: "Tuliskan deskripsi kenangan indah apa yang telah kalian buat di hari istimewa ini.",
+                image: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23EADBC8'/><text x='50' y='50' font-family='sans-serif' font-size='10' fill='%238B5E3C' text-anchor='middle'>Klik Ganti Foto</text></svg>"
+            });
+            renderTimeline();
+            showToast("Momen baru berhasil ditambahkan!");
+        }
+
+        function deleteTimelineEvent(id) {
+            if (mensiveState.isViewMode) return;
+            mensiveState.timelineEvents = mensiveState.timelineEvents.filter(e => e.id !== id);
+            renderTimeline();
+            showToast("Momen berhasil dihapus.");
+        }
+
+        function triggerTimelineImgUpload(id) {
+            if (mensiveState.isViewMode) return;
+            activeChangingTimelineId = id;
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = 'image/*';
+            input.onchange = function(e) {
+                const file = e.target.files[0];
+                if (!file) return;
+                
+                const reader = new FileReader();
+                reader.onload = function(evt) {
+                    const base64Img = evt.target.result;
+                    const item = mensiveState.timelineEvents.find(ev => ev.id === activeChangingTimelineId);
+                    if (item) {
+                        item.image = base64Img;
+                        document.getElementById(`timelineImg-${activeChangingTimelineId}`).src = base64Img;
+                        showToast("Foto momen diperbarui!");
+                    }
+                }
+                reader.readAsDataURL(file);
+            };
+            input.click();
+        }
+
+        /* --- PHOTO GALLERY --- */
+        function renderGallery() {
+            const grid = document.getElementById('galleryGrid');
+            grid.innerHTML = "";
+
+            mensiveState.galleryImages.forEach((src, idx) => {
+                const card = document.createElement('div');
+                card.className = "group relative aspect-square bg-brown-200 rounded-3xl overflow-hidden shadow-md border border-brown-300/40 hover:scale-[1.03] transition duration-300";
+                
+                const deleteOverlayHtml = mensiveState.isViewMode ? '' : `
+                    <div class="absolute inset-0 bg-brown-900/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+                        <button onclick="deleteGalleryImage(${idx})" class="w-10 h-10 rounded-full bg-red-600 hover:bg-red-500 text-white flex items-center justify-center transition shadow" title="Hapus Foto">
+                            <i class="fa-solid fa-trash-can text-sm"></i>
+                        </button>
+                    </div>
+                `;
+
+                card.innerHTML = `
+                    <img src="${src}" class="w-full h-full object-cover" alt="Galeri">
+                    ${deleteOverlayHtml}
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function triggerGalleryUpload() {
+            if (mensiveState.isViewMode) return;
+            document.getElementById('galleryUploadInput').click();
+        }
+
+        function handleGalleryUpload(event) {
+            if (mensiveState.isViewMode) return;
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            showToast("Mengunggah foto baru...");
+            reader.onload = function(e) {
+                mensiveState.galleryImages.push(e.target.result);
+                renderGallery();
+                showToast("Foto berhasil dimasukkan ke Memory Box!");
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function deleteGalleryImage(idx) {
+            if (mensiveState.isViewMode) return;
+            mensiveState.galleryImages.splice(idx, 1);
+            renderGallery();
+            showToast("Foto dihapus dari galeri.");
+        }
+
+        /* --- STICKY NOTES BOARD --- */
+        function renderStickyNotes() {
+            const container = document.getElementById('stickyNotesContainer');
+            container.innerHTML = "";
+
+            mensiveState.stickyNotes.forEach((note, index) => {
+                const div = document.createElement('div');
+                div.className = `${note.color} p-6 rounded-3xl border border-brown-300/40 shadow-lg transform relative transition-transform hover:scale-[1.02]`;
+                div.style.transform = `rotate(${note.rotation}deg)`;
+                
+                const deleteBtnHtml = mensiveState.isViewMode ? '' : `
+                    <button onclick="deleteStickyNote(${note.id})" class="absolute top-3 right-3 text-brown-500 hover:text-red-500 transition text-sm"><i class="fa-solid fa-xmark"></i></button>
+                `;
+
+                div.innerHTML = `
+                    <i class="fa-solid fa-thumbtack text-amber-600 absolute -top-2 left-1/2 -translate-x-1/2"></i>
+                    ${deleteBtnHtml}
+                    <p ${mensiveState.isViewMode ? '' : 'contenteditable="true"'} onblur="updateStickyNoteText(${note.id}, this.innerText)" class="text-sm italic text-brown-850 mt-2 focus:outline-none leading-relaxed">"${note.text}"</p>
+                `;
+                container.appendChild(div);
+            });
+        }
+
+        function addStickyNote() {
+            if (mensiveState.isViewMode) return;
+            const input = document.getElementById('stickyNoteInput');
+            const text = input.value.trim();
+            if (!text) return;
+
+            const nextId = mensiveState.stickyNotes.length > 0 ? Math.max(...mensiveState.stickyNotes.map(n => n.id)) + 1 : 1;
+            const colors = ["bg-amber-50", "bg-amber-100", "bg-orange-50", "bg-brown-100/55"];
+            const rotations = [-3, -1.5, 1.5, 3, -2, 2.5];
+            
+            mensiveState.stickyNotes.push({
+                id: nextId,
+                text: text,
+                rotation: rotations[Math.floor(Math.random() * rotations.length)],
+                color: colors[Math.floor(Math.random() * colors.length)]
+            });
+
+            input.value = "";
+            renderStickyNotes();
+            showToast("Memo manis berhasil ditempel!");
+        }
+
+        function updateStickyNoteText(id, text) {
+            if (mensiveState.isViewMode) return;
+            const note = mensiveState.stickyNotes.find(n => n.id === id);
+            if (note) {
+                note.text = text;
+            }
+        }
+
+        function deleteStickyNote(id) {
+            if (mensiveState.isViewMode) return;
+            mensiveState.stickyNotes = mensiveState.stickyNotes.filter(n => n.id !== id);
+            renderStickyNotes();
+            showToast("Memo dilepas.");
+        }
+
+        /* --- LOVE LETTERS --- */
+        function openLetterModal(idx) {
+            activeLetterIdx = idx;
+            const modal = document.getElementById('letterModal');
+            const body = document.getElementById('letterBodyContent');
+            const dateSpan = document.getElementById('letterDate');
+
+            const date = new Date();
+            const indonesianMonths = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
+            dateSpan.innerText = `${indonesianMonths[date.getMonth()]} ${date.getFullYear()}`;
+
+            body.innerHTML = msmUnescapeLineBreaks(mensiveState[`letter${idx}Text`]).replace(/\n/g, '<br>');
+            
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.children[0].classList.remove('scale-95');
+            }, 10);
+        }
+
+        function closeLetterModal() {
+            const modal = document.getElementById('letterModal');
+            modal.children[0].classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        function saveCurrentLetterText() {
+            if (mensiveState.isViewMode) return;
+            const body = document.getElementById('letterBodyContent');
+            const cleanText = body.innerHTML.replace(/<br\s*\/?>/gi, '\n').replace(/<\/?[^>]+(>|$)/g, "");
+            mensiveState[`letter${activeLetterIdx}Text`] = cleanText;
+        }
+
+        function msmUnescapeLineBreaks(str) {
+            return str || "";
+        }
+
+        /* --- BUCKET LIST SYSTEM --- */
+        function renderBucketList() {
+            const container = document.getElementById('bucketList');
+            container.innerHTML = "";
+
+            mensiveState.bucketListItems.forEach((item, idx) => {
+                const div = document.createElement('div');
+                div.className = `flex items-center justify-between p-4 rounded-2xl border transition duration-200 ${item.completed ? 'bg-brown-100/50 border-brown-200' : 'bg-white border-brown-200 shadow-sm'}`;
+                
+                const deleteBtnHtml = mensiveState.isViewMode ? '' : `
+                    <button onclick="deleteBucketItem(${idx})" class="text-brown-400 hover:text-red-500 transition text-sm"><i class="fa-solid fa-circle-minus"></i></button>
+                `;
+
+                div.innerHTML = `
+                    <div class="flex items-center gap-3 flex-1 mr-4">
+                        <input type="checkbox" ${item.completed ? 'checked' : ''} onchange="toggleBucketStatus(${idx})" class="w-5 h-5 rounded text-brown-600 focus:ring-brown-500 cursor-pointer accent-brown-600">
+                        <span ${mensiveState.isViewMode ? '' : 'contenteditable="true"'} onblur="updateBucketText(${idx}, this.innerText)" class="text-sm text-brown-800 focus:outline-none flex-1 ${item.completed ? 'line-through text-brown-400 font-medium' : 'font-semibold'}">${item.text}</span>
+                    </div>
+                    ${deleteBtnHtml}
+                `;
+                container.appendChild(div);
+            });
+        }
+
+        function toggleBucketStatus(idx) {
+            mensiveState.bucketListItems[idx].completed = !mensiveState.bucketListItems[idx].completed;
+            renderBucketList();
+            showToast("Kemajuan mimpi kita diperbarui!");
+        }
+
+        function updateBucketText(idx, val) {
+            if (mensiveState.isViewMode) return;
+            mensiveState.bucketListItems[idx].text = val;
+        }
+
+        function addBucketItem() {
+            if (mensiveState.isViewMode) return;
+            const input = document.getElementById('bucketInput');
+            const text = input.value.trim();
+            if (!text) return;
+
+            mensiveState.bucketListItems.push({ text: text, completed: false });
+            input.value = "";
+            renderBucketList();
+            showToast("Mimpi baru ditambahkan ke daftar!");
+        }
+
+        function deleteBucketItem(idx) {
+            if (mensiveState.isViewMode) return;
+            mensiveState.bucketListItems.splice(idx, 1);
+            renderBucketList();
+            showToast("Rencana dihapus.");
+        }
+
+        /* --- THE COUPLE QUIZ ENGINE --- */
+        function renderQuiz() {
+            const quiz = mensiveState.quizzes[currentQuizIndex];
+            document.getElementById('quizCounter').innerText = currentQuizIndex + 1;
+            
+            document.getElementById('quizQuestion').innerText = quiz.question;
+            document.getElementById('quizOption1').innerText = quiz.options[0];
+            document.getElementById('quizOption2').innerText = quiz.options[1];
+            document.getElementById('quizOption3').innerText = quiz.options[2];
+            document.getElementById('correctAnswerSelect').value = quiz.correct.toString();
+
+            for(let i=1; i<=3; i++) {
+                const btn = document.getElementById(`quizOption${i}`).parentElement;
+                btn.className = "w-full text-left bg-brown-800 hover:bg-brown-600 px-5 py-4 rounded-xl transition border border-brown-600 hover:border-brown-400 flex items-center justify-between group text-white";
+                btn.querySelector('i').className = "fa-regular fa-circle text-brown-500 group-hover:text-brown-300";
+            }
+        }
+
+        function updateQuizQuestion(text) {
+            if (mensiveState.isViewMode) return;
+            mensiveState.quizzes[currentQuizIndex].question = text;
+        }
+
+        function updateQuizOption(optIdx, text) {
+            if (mensiveState.isViewMode) return;
+            mensiveState.quizzes[currentQuizIndex].options[optIdx - 1] = text;
+        }
+
+        function updateCorrectAnswer(val) {
+            if (mensiveState.isViewMode) return;
+            mensiveState.quizzes[currentQuizIndex].correct = parseInt(val);
+            showToast("Kunci jawaban berhasil diubah!");
+        }
+
+        function selectAnswer(optIdx) {
+            const quiz = mensiveState.quizzes[currentQuizIndex];
+            const isCorrect = optIdx === quiz.correct;
+
+            for(let i=1; i<=3; i++) {
+                const btn = document.getElementById(`quizOption${i}`).parentElement;
+                const icon = btn.querySelector('i');
+                if (i === quiz.correct) {
+                    btn.className = "w-full text-left bg-emerald-950 px-5 py-4 rounded-xl border border-emerald-500 flex items-center justify-between text-emerald-200 font-bold";
+                    icon.className = "fa-solid fa-circle-check text-emerald-400";
+                } else if (i === optIdx) {
+                    btn.className = "w-full text-left bg-red-950 px-5 py-4 rounded-xl border border-red-500 flex items-center justify-between text-red-200";
+                    icon.className = "fa-solid fa-circle-xmark text-red-400";
+                }
+            }
+
+            if (isCorrect) {
+                showToast("Jawaban kamu tepat sekali! Kamu perhatian banget ❤️");
+                playChimeSound(true);
+                createFloatingHearts();
+            } else {
+                playChimeSound(false);
+                showToast("Yah, salah sedikit! Tapi tidak apa-apa 🤗");
+            }
+        }
+
+        function nextQuizStep() {
+            currentQuizIndex = (currentQuizIndex + 1) % mensiveState.quizzes.length;
+            renderQuiz();
+        }
+
+        // Synthesizing a cute sound effect when answering quiz questions
+        function playChimeSound(success) {
+            try {
+                const ctx = new (window.AudioContext || window.webkitAudioContext)();
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                
+                osc.type = 'sine';
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                
+                if (success) {
+                    osc.frequency.setValueAtTime(523.25, ctx.currentTime); // C5
+                    osc.frequency.setValueAtTime(659.25, ctx.currentTime + 0.1); // E5
+                    gain.gain.setValueAtTime(0.15, ctx.currentTime);
+                    gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + 0.3);
+                    osc.start();
+                    osc.stop(ctx.currentTime + 0.3);
+                } else {
+                    osc.frequency.setValueAtTime(220, ctx.currentTime); // A3
+                    osc.frequency.setValueAtTime(196, ctx.currentTime + 0.1); // G3
+                    gain.gain.setValueAtTime(0.15, ctx.currentTime);
+                    gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + 0.35);
+                    osc.start();
+                    osc.stop(ctx.currentTime + 0.35);
+                }
+            } catch (e) {
+                // Fail-safe silently if context is blocked
+            }
+        }
+
+        function createFloatingHearts() {
+            const count = 10;
+            for (let i = 0; i < count; i++) {
+                const heart = document.createElement('i');
+                heart.className = "fa-solid fa-heart text-red-500 floating-heart text-lg md:text-2xl z-40";
+                heart.style.left = `${Math.random() * 80 + 10}vw`;
+                heart.style.bottom = `${Math.random() * 20 + 10}vh`;
+                heart.style.animationDuration = `${Math.random() * 1.5 + 1}s`;
+                document.body.appendChild(heart);
+                setTimeout(() => heart.remove(), 2500);
+            }
+        }
+
+        /* --- DOWNLOAD AND ENCRYPT ENGINE --- */
+        function saveAndDownload() {
+            showToast("Mengunci mode editor & mempersiapkan file untuk pasangan Anda...");
+
+            // Make sure the state saved in the downloaded package has `isViewMode` locked to true
+            let finalStateToPersist = Object.assign({}, mensiveState);
+            finalStateToPersist.isViewMode = true;
+
+            const serializedState = JSON.stringify(finalStateToPersist);
+
+            // Clone current DOM for processing
+            let clonedDoc = document.documentElement.cloneNode(true);
+
+            // Remove editor visual components from clone
+            const elementsToRemove = [
+                'controlPanel', 'addTimelineBtnContainer', 'addGalleryBtnContainer',
+                'stickyNotesInputArea', 'bucketInputArea', 'quizAdminArea', 
+                'quizEditorBadge', 'datePickerContainer'
+            ];
+            elementsToRemove.forEach(id => {
+                const el = clonedDoc.querySelector(`#${id}`);
+                if (el) el.remove();
+            });
+
+            // Strip delete buttons and edit tools inside the cloned document
+            clonedDoc.querySelectorAll('[title="Hapus momen ini"]').forEach(el => el.remove());
+            clonedDoc.querySelectorAll('button[onclick*="delete"]').forEach(el => el.remove());
+            clonedDoc.querySelectorAll('button[onclick*="addNewTimelineEvent"]').forEach(el => el.remove());
+            clonedDoc.querySelectorAll('button[onclick*="triggerGalleryUpload"]').forEach(el => el.remove());
+            clonedDoc.querySelectorAll('#bucketInput')?.forEach(el => el.parentElement?.remove());
+
+            // Make all edit areas read-only in downloaded version
+            clonedDoc.querySelectorAll('[contenteditable="true"]').forEach(el => {
+                el.removeAttribute('contenteditable');
+                // Clean edit lines
+                el.classList.remove('focus:outline-dashed', 'focus:outline-2', 'focus:outline-brown-400', 'focus:outline-1', 'focus:outline-brown-300');
+            });
+
+            // Lock Anniversary Date Picker
+            const dateInput = clonedDoc.querySelector('#anniversaryDateInput');
+            if (dateInput) {
+                dateInput.setAttribute('disabled', 'true');
+                dateInput.classList.add('cursor-default');
+            }
+
+            // Restructure modal labels
+            const modalHeader = clonedDoc.querySelector('#letterModalHeaderTitle');
+            if (modalHeader) modalHeader.innerHTML = '<i class="fa-solid fa-heart"></i> Surat Spesial Untukmu';
+            const modalFooterNote = clonedDoc.querySelector('#letterModalFooterNote');
+            if (modalFooterNote) modalFooterNote.innerText = "Dibaca dengan penuh kehangatan.";
+
+            // Find and inject locked state inside scripts
+            const oldScripts = clonedDoc.querySelectorAll('script');
+            let mainScriptElement = null;
+            oldScripts.forEach(script => {
+                if (script.innerHTML.includes('let mensiveState =')) {
+                    mainScriptElement = script;
+                }
+            });
+
+            if (mainScriptElement) {
+                const overrideCode = `
+                    \n// Locked viewmode state injected during packaging
+                    window.__PERSISTED_MENSIVE_DATA__ = ${serializedState};
+                `;
+                mainScriptElement.innerHTML = overrideCode + mainScriptElement.innerHTML;
+            }
+
+            // Build full HTML package
+            const htmlContent = "<!DOCTYPE html>\n" + clonedDoc.outerHTML;
+
+            // Trigger file download
+            const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Our_Special_Mensiversary_Website.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+
+            showToast("Website berhasil disiapkan! Berikan file ini sebagai hadiah romantis untuknya ✨");
+        }
+    </script>
+
+</body></html>
